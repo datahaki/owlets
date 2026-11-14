@@ -58,7 +58,7 @@ public class Expand<T extends StateCostNode> {
   }
 
   private void expand(int limit, Supplier<Boolean> isFinished) {
-    // TODO OWL API probably should be implemented in separate Expand
+    // TODO API probably should be implemented in separate Expand
     if (expandInterface instanceof ObservingExpandInterface<T> observingExpandInterface) {
       if (observingExpandInterface.isObserving()) {
         final Map<Scalar, Scalar> observations = new LinkedHashMap<>();

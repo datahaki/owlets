@@ -48,7 +48,7 @@ public class DefaultRrts implements Rrts {
     // that means no sanity collision check on state is carried out inside function insertAsNode
     int size = nodeCollection.size();
     if (size == 0) {
-      RrtsNode rrtsNode = RrtsNode.createRoot(state, RealScalar.ZERO); // TODO OWL ALG units?
+      RrtsNode rrtsNode = RrtsNode.createRoot(state, RealScalar.ZERO); // TODO ALG units?
       nodeCollection.insert(rrtsNode);
       return Optional.of(rrtsNode);
     }
@@ -66,7 +66,7 @@ public class DefaultRrts implements Rrts {
     return Optional.empty();
   }
 
-  // TODO OWL API probably remove
+  // TODO API probably remove
   private boolean isInsertPlausible(Tensor state) {
     RrtsNode nearest = nodeCollection.nearTo(state, 1).iterator().next().rrtsNode();
     return isCollisionFree(transitionSpace.connect(nearest.state(), state));

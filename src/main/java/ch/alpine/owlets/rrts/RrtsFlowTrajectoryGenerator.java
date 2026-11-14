@@ -77,7 +77,7 @@ public class RrtsFlowTrajectoryGenerator {
         ti = ti.add(spacing.Get(i));
         StateTime stateTime = new StateTime(samples.get(i), ti);
         StateTime orig = trajectory.getLast().stateTime();
-        // TODO OWL ALG this boolean expression appears twice => extract to function
+        // TODO ALG this boolean expression appears twice => extract to function
         Tensor u = (transition instanceof DirectedTransition directedTransition && !directedTransition.isForward) //
             ? uBetween.apply(stateTime, orig) //
             : uBetween.apply(orig, stateTime);

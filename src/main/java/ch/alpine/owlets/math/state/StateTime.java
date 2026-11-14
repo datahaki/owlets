@@ -12,7 +12,7 @@ import ch.alpine.tensor.alg.Append;
 /** @param x the state
  * @param time the time of the state
  * @throws Exception if either of the input parameters is null */
-// TODO OWL stateTime wraps a Tensor where Last is time
+// TODO stateTime wraps a Tensor where Last is time
 public record StateTime(Tensor state, Scalar time) implements Serializable {
   public StateTime(Tensor state, Scalar time) {
     this.state = state.unmodifiable();

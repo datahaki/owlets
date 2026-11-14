@@ -29,7 +29,7 @@ class RrtsNodeImpl extends SetNode<RrtsNode> implements RrtsNode {
 
   @Override
   public void rewireTo(RrtsNode child, Scalar costFromParent) {
-    // TODO OWL check that child.parent != this
+    // TODO check that child.parent != this
     child.parent().removeEdgeTo(child);
     insertEdgeTo(child);
     final Scalar nodeCostFromRoot = costFromRoot().add(costFromParent);

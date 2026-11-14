@@ -16,7 +16,7 @@ import ch.alpine.tensor.Tensors;
 import ch.alpine.tensor.alg.Append;
 
 /** distinguishes the first 2 coordinates of StateTime::state */
-// TODO OWL name is not adequate
+// TODO name is not adequate
 class SparseStateTimeRegionMembers implements StateTimeRegionCallback, Serializable {
   /** magic constants of scale are not universal but are suitable for most examples */
   private final RasterMap<StateTime> rasterMap = new LinearRasterMap<>(Tensors.vector(10, 10));
