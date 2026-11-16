@@ -3,8 +3,6 @@ package ch.alpine.owlets.math.order;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-import java.io.IOException;
-
 import org.junit.jupiter.api.Test;
 
 import ch.alpine.tensor.Scalar;
@@ -13,7 +11,7 @@ import ch.alpine.tensor.qty.Quantity;
 
 class ScalarSlackSemiorderTest {
   @Test
-  void testSimple() throws ClassNotFoundException, IOException {
+  void testSimple() {
     OrderComparator<Scalar> scalarSlackSemiorder = Serialization.copy(new ScalarSlackSemiorder(Quantity.of(2, "s")));
     assertEquals(scalarSlackSemiorder.compare(Quantity.of(2, "s"), Quantity.of(5, "s")), OrderComparison.STRICTLY_PRECEDES);
     assertEquals(scalarSlackSemiorder.compare(Quantity.of(2, "s"), Quantity.of(1, "s")), OrderComparison.INDIFFERENT);

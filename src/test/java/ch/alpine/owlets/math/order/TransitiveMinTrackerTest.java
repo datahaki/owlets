@@ -4,7 +4,6 @@ package ch.alpine.owlets.math.order;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import java.io.IOException;
 import java.util.Collections;
 import java.util.List;
 
@@ -60,7 +59,7 @@ class TransitiveMinTrackerTest {
   }
 
   @Test
-  void testLexicographic() throws ClassNotFoundException, IOException {
+  void testLexicographic() {
     List<OrderComparator<? extends Object>> comparators = Collections.nCopies(2, ScalarTotalOrder.INSTANCE);
     Tensor tensorX = Tensors.fromString("{1, 2}");
     Tensor tensorY = Tensors.fromString("{2, 3}");

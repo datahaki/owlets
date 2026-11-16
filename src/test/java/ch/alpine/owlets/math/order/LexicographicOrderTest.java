@@ -4,7 +4,6 @@ package ch.alpine.owlets.math.order;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-import java.io.IOException;
 import java.io.Serializable;
 import java.util.Collections;
 import java.util.LinkedList;
@@ -91,7 +90,7 @@ class LexicographicOrderTest {
   }
 
   @Test
-  void testSerializable() throws ClassNotFoundException, IOException {
+  void testSerializable() {
     @SuppressWarnings("unchecked")
     OrderComparator<Scalar> comparator1 = new Order<>( //
         (BiPredicate<Scalar, Scalar> & Serializable) (x, y) -> Scalars.divides(Abs.FUNCTION.apply(x), Abs.FUNCTION.apply(y)));
