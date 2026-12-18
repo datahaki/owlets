@@ -9,13 +9,13 @@ import java.util.List;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
+import ch.alpine.extern.PackageTestAccess;
 import ch.alpine.owlets.math.order.OrderComparator;
 import ch.alpine.owlets.math.order.ScalarSlackSemiorder;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Scalars;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.alg.VectorQ;
-import ch.alpine.tensor.ext.PackageTestAccess;
 import ch.alpine.tensor.pdf.RandomChoice;
 
 /** immutable */

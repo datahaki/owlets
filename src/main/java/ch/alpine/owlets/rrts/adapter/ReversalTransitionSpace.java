@@ -4,6 +4,7 @@ package ch.alpine.owlets.rrts.adapter;
 import java.io.Serializable;
 import java.util.stream.IntStream;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.sophis.ts.Transition;
 import ch.alpine.sophis.ts.TransitionSpace;
 import ch.alpine.sophis.ts.TransitionWrap;
@@ -11,7 +12,6 @@ import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.alg.Array;
-import ch.alpine.tensor.ext.Integers;
 import ch.alpine.tensor.sca.Ceiling;
 import ch.alpine.tensor.sca.Sign;
 

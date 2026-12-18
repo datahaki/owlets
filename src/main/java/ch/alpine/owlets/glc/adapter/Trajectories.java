@@ -6,10 +6,10 @@ import java.util.Collections;
 import java.util.List;
 import java.util.function.Predicate;
 
+import ch.alpine.extern.Lists;
 import ch.alpine.owlets.math.state.TrajectorySample;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Scalars;
-import ch.alpine.tensor.ext.Lists;
 
 public enum Trajectories {
   ;

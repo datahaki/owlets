@@ -4,7 +4,7 @@ package ch.alpine.owlets.math.order;
 import java.io.Serializable;
 import java.util.List;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 
 /* See Chapter 2.7.5 in "Multi-Objective Optimization Using Preference Structures" */
 public class LexicographicOrder<T> implements OrderComparator<List<T>>, Serializable {

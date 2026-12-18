@@ -4,10 +4,10 @@ package ch.alpine.owlets.math.order;
 import java.io.Serializable;
 import java.util.Comparator;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Scalars;
 import ch.alpine.tensor.Tensor;
-import ch.alpine.tensor.ext.Integers;
 import ch.alpine.tensor.sca.Floor;
 
 /** comparator for vectors

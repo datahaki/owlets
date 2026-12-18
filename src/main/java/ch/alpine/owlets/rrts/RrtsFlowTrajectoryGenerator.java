@@ -8,6 +8,8 @@ import java.util.List;
 import java.util.Objects;
 import java.util.function.BiFunction;
 
+import ch.alpine.extern.Integers;
+import ch.alpine.extern.Lists;
 import ch.alpine.owlets.math.state.StateTime;
 import ch.alpine.owlets.math.state.TrajectorySample;
 import ch.alpine.owlets.rrts.adapter.DirectedTransition;
@@ -22,8 +24,6 @@ import ch.alpine.sophus.api.TensorMetric;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.alg.Reverse;
-import ch.alpine.tensor.ext.Integers;
-import ch.alpine.tensor.ext.Lists;
 import ch.alpine.tensor.red.Max;
 import ch.alpine.tensor.red.Nest;
 import ch.alpine.tensor.sca.Ceiling;

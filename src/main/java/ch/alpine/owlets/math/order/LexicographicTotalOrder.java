@@ -4,7 +4,7 @@ package ch.alpine.owlets.math.order;
 import java.util.Comparator;
 import java.util.List;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 
 @SuppressWarnings({ "unchecked", "rawtypes" })
 public enum LexicographicTotalOrder implements Comparator<List<Comparable>> {

@@ -6,7 +6,7 @@ import java.util.Set;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 
 @SuppressWarnings("rawtypes")
 public enum ProductTotalOrder implements OrderComparator<List<Comparable>> {
