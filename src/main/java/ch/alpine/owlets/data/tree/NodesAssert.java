@@ -12,8 +12,8 @@ public enum NodesAssert {
     final T root = Nodes.rootFrom(best);
     if (size != Nodes.ofSubtree(root).size()) {
       IO.println("****NODE CHECK****");
-      System.out.println("Nodes in DomainMap: " + size);
-      System.out.println("Nodes in SubTree from Node: " + Nodes.ofSubtree(best).size());
+      IO.println("Nodes in DomainMap: " + size);
+      IO.println("Nodes in SubTree from Node: " + Nodes.ofSubtree(best).size());
       throw new RuntimeException();
     }
   }

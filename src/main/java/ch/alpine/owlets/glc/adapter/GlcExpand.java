@@ -33,7 +33,7 @@ public class GlcExpand extends Expand<GlcNode> {
         expandInterface.expand(next.orElseThrow());
         ++expandCount;
       } else { // queue is empty
-        System.out.println("*** Queue is empty -- No Goal was found ***");
+        IO.println("*** Queue is empty -- No Goal was found ***");
         break;
       }
     }

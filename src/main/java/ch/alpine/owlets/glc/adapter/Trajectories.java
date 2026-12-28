@@ -35,9 +35,9 @@ public enum Trajectories {
 
   /** @param list */
   public static void print(List<TrajectorySample> list) {
-    System.out.println("Trajectory (" + list.size() + ")");
+    IO.println("Trajectory (" + list.size() + ")");
     for (TrajectorySample sample : list)
-      System.out.println(sample.toInfoString());
+      IO.println(sample.toInfoString());
   }
 
   /** @param time

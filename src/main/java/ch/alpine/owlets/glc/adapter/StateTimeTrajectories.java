@@ -45,8 +45,8 @@ public enum StateTimeTrajectories {
    * 
    * @param list */
   public static void print(List<StateTime> list) {
-    System.out.println("Trajectory (" + list.size() + ")");
+    IO.println("Trajectory (" + list.size() + ")");
     for (StateTime stateTime : list)
-      System.out.println(stateTime.toInfoString());
+      IO.println(stateTime.toInfoString());
   }
 }

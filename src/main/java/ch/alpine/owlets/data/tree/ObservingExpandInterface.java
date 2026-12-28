@@ -20,11 +20,11 @@ public interface ObservingExpandInterface<T extends StateCostNode> extends Expan
    * DEFAULT: print short summary */
   default void process(Map<Scalar, Scalar> observations) {
     if (!observations.isEmpty()) {
-      System.out.print("time until first solution:\t");
+      IO.print("time until first solution:\t");
       observations.keySet().stream().findFirst().ifPresent(System.out::println);
       // ---
       List<Scalar> values = new ArrayList<>(observations.values());
-      System.out.println("cost gradient:\t" + values.getFirst() + " -> " + values.getLast());
+      IO.println("cost gradient:\t" + values.getFirst() + " -> " + values.getLast());
     }
   }
 

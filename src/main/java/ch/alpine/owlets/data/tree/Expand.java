@@ -52,7 +52,7 @@ public class Expand<T extends StateCostNode> {
     expand(Integer.MAX_VALUE, () -> {
       boolean bool = Scalars.lessEquals(timeLimit, timing.seconds());
       if (bool && expandInterface.getBest().isEmpty())
-        System.out.println("*** TimeLimit reached -- No Goal was found ***");
+        IO.println("*** TimeLimit reached -- No Goal was found ***");
       return bool;
     });
   }
@@ -89,7 +89,7 @@ public class Expand<T extends StateCostNode> {
         expandInterface.expand(next.orElseThrow());
         ++expandCount;
       } else { // queue is empty
-        System.out.println("*** Queue is empty -- No Goal was found ***");
+        IO.println("*** Queue is empty -- No Goal was found ***");
         break;
       }
     }
