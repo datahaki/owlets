@@ -33,6 +33,6 @@ class BoundedEpisodeIntegratorTest {
         StateSpaceModels.SINGLE_INTEGRATOR, //
         TimeIntegrators.EULER, //
         new StateTime(Tensors.vector(1, 2), RealScalar.ZERO), //
-        RealScalar.of(-1)));
+        RealScalar.MINUS_ONE));
   }
 }
